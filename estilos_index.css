@@ -1,0 +1,183 @@
+/* ===== Reset básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Fondo y tipografía ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('fondominimalista.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Contenedor principal ===== */
+.contenedor {
+    text-align: center;
+}
+
+/* ===== Título ===== */
+.contenedor h1 {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* ===== Imagen redondeada ===== */
+.foto {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    margin-bottom: 2rem;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* ===== Botón centrado debajo de la foto ===== */
+.boton-contenedor {
+    margin-top: 10px;
+}
+
+/* ===== Botón ===== */
+.boton {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #fff;
+    color: #000; /* Cambia el color del texto a negro */
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.boton:hover {
+    background: #dfe6e9;
+    transform: scale(1.05);
+}
+
+
+.menu-interactivo {
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    z-index: 200;
+}
+.menu-toggle {
+    background: #222;
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.menu-opciones {
+    display: none;
+    flex-direction: column;
+    background: rgba(30,30,30,0.95);
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 10px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    min-width: 140px;
+}
+.menu-opciones.visible {
+    display: flex;
+}
+.menu-opciones li {
+    list-style: none;
+    margin: 10px 0;
+    text-align: left;
+    padding: 0 20px;
+}
+.menu-opciones a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+.menu-opciones a:hover {
+    text-decoration: underline;
+}
+.github-grande-menu {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+.github-grande-menu:hover {
+    transform: scale(1.1);
+}
+
+.linkedin-grande-menu {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    cursor: pointer;
+    background: #fff;
+}
+.linkedin-grande-menu:hover {
+    transform: scale(1.1);
+}
+
+/* Adaptación para móviles */
+@media (max-width: 600px) {
+    body {
+        height: auto;
+        min-height: 100vh;
+        display: block;
+        padding: 10px;
+    }
+    .contenedor {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+    .contenedor h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+    .foto {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 1rem;
+    }
+    .boton {
+        padding: 10px 18px;
+        font-size: 1rem;
+        border-radius: 20px;
+    }
+    .menu-interactivo {
+        top: 10px;
+        left: 10px;
+    }
+    .github-grande-menu,
+    .linkedin-grande-menu {
+        width: 24px;
+        height: 24px;
+        margin-right: 6px;
+    }
+    .menu-opciones {
+        min-width: 100px;
+        padding: 6px 0;
+    }
+    .menu-opciones li {
+        margin: 6px 0;
+        padding: 0 10px;
+    }
+}

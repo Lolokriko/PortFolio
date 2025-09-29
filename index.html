@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Manuel Rico Ruiz</title>
+    <link rel="stylesheet" href="estilos_index.css">
+</head>
+
+<body>
+    <!-- Menú interactivo arriba a la izquierda -->
+    <nav class="menu-interactivo">
+        <button class="menu-toggle">&#9776;</button>
+        <ul class="menu-opciones">
+            <li>
+                <a href="https://github.com/Lolokriko/PortFolio" target="_blank">
+                    <img src="githubwhite.png" alt="GitHub" class="github-grande-menu" />
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/feed/" target="_blank">
+                    <img src="logolinkedin.png" alt="LinkedIn" class="linkedin-grande-menu" />
+                </a>
+            </li>
+            <li>
+                <a href="2pagina.html">Ver Portfolio</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <h1>Manuel Rico Ruiz</h1>
+
+        <!-- Foto centrada con los bordes redondeados -->
+        <img src="micara.png" alt="Foto de Manuel Rico Ruiz" class="foto">
+
+        <!-- Botón centrado debajo de la foto -->
+        <div class="boton-contenedor">
+            <a href="2pagina.html" class="boton">Ver Portfolio de Manuel Rico</a>
+        </div>
+    </main>
+
+    <script>
+        // Mostrar/ocultar menú interactivo
+        const toggle = document.querySelector('.menu-toggle');
+        const opciones = document.querySelector('.menu-opciones');
+        toggle.addEventListener('click', () => {
+            opciones.classList.toggle('visible');
+        });
+    </script>
+</body>
+</html>
